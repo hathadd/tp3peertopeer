@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebRTC P2P Video + Chat</title>
+</head>
+<body>
+    <h1>WebRTC P2P Video</h1>
+
+    <video id="localVideo" autoplay muted style="width: 45%;"></video>
+    <video id="remoteVideo" autoplay style="width: 45%;"></video>
+    <br>
+
+    <input type="text" id="chatInput" placeholder="Écrire un message">
+    <button id="sendBtn" disabled>Envoyer</button>
+    <textarea id="log" rows="10" cols="50" disabled></textarea>
+    <br>
+    <button id="startBtn">Start</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/client.js"></script>
+</body>
+</html>
